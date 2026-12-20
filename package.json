@@ -1,0 +1,16 @@
+{
+  "name": "warrantchain",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Blockchain-based digital warrant enforcement and forensic evidence management demo",
+  "scripts": {
+    "install:all": "npm install && npm --prefix blockchain install && npm --prefix frontend install && npm --prefix backend install",
+    "compile": "npm --prefix blockchain run compile",
+    "test": "npm --prefix blockchain test",
+    "node": "npm --prefix blockchain run node",
+    "deploy:local": "npm --prefix blockchain run deploy:local",
+    "deploy:sepolia": "npm --prefix blockchain run deploy:sepolia",
+    "frontend": "npm --prefix frontend run dev",
+    "backend": "npm --prefix backend run dev"
+  }
+}

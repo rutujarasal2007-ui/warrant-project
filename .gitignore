@@ -1,0 +1,13 @@
+node_modules/
+.env
+.env.*
+!.env.example
+artifacts/
+cache/
+coverage/
+frontend/dist/
+backend/uploads/*
+backend/data/*
+!backend/uploads/.gitkeep
+!backend/data/.gitkeep
+backend/tmp/
